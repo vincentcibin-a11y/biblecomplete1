@@ -86,6 +86,7 @@ let database, progressRef, ready=false;
 let remainingOnly=false;
 let sharedMode=false;
 const localKey="biblecomplete-new-testament";
+let snapshotUnsubscribe=null;
 const status=document.getElementById("liveStatus");
 
 function update(){
